@@ -1,4 +1,3 @@
-## Vakil India: Your Expert in Gazette Notification for Name Change
+## Vakil India will help with the gazette notification for a name change
 
-Vakil India simplifies the process of **[Gazette Notification for Name Change](https://vakilindia.in/)** and gender changes. We handle all the legal formalities, ensuring a smooth and hassle-free experience. Get your official name or gender change document with our expert assistance.
-
+Vakil India helps in getting a gazette notification. Gazette is a legal document which is required for name change. There is a procedure to get the **[gazette notification for name change](https://vakilindia.in/name-change/)**. Vakil India provides this service. Through this service, the name change is published in the gazette. For which the person does not need to go anywhere.
