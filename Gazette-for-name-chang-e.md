@@ -1,0 +1,3 @@
+## Name Change Gazette: Simplified with Vakil India
+
+Vakil India helps you get the '**[Gazette Notification for Name Change](https://vakilindia.in/gender-change/)**'. Think of the gazette as an official government paper that you need when changing your name. There is a way to get this name change published in the gazette, and Vakil India helps you with that. Because of their service, your name change gets published in the gazette notification, and you don't even have to go anywhere for it."
