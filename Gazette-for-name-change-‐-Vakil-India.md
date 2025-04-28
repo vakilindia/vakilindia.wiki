@@ -1,0 +1,3 @@
+## Gazette Name Change: Your Simple Guide
+
+Need to change your name in the official record? This page tells you about the **[Gazette Name Change](https://vakilindia.in/contact-us/)** process. It's how you make your new name legal. We explain the simple steps you need to follow. Learn where to apply and what papers you need. Get all the important details about the [Gazette Name Change](https://vakilindia.in/contact-us/) right here. Make the official change without any trouble.
