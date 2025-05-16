@@ -1,0 +1,3 @@
+## Gazette Notification for Name Change Process
+
+**[Gazette notification for name change](https://vakilindia.in/category/gazette-notification-for-name-change/)** This is a legal document published by the government. It is used for the process of changing the name legally. The notification of name change is published in the gazette. After this, it is considered as proof of name change. When a person goes to change the name in any document or identity card, he is asked for proof of name change. In such a situation, this gazette is given as proof of name change. This gazette is accepted everywhere.
