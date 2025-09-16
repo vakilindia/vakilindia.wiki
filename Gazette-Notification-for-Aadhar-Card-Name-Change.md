@@ -1,0 +1,3 @@
+## Vakil India: Your Guide to a Smooth Gazette Notification for Aadhar Card Name Change
+
+Looking to correct or change your name on your Aadhar card? Vakil India simplifies the process of obtaining a [gazette notification for name change in Aadhar card](https://vakilindia.in/). A gazette notification for name change is a crucial legal document that validates your new name. While a direct Aadhar card name change online isn't possible through the government portal for major changes, a gazette notification is the official and accepted route. We assist you every step of the way, from drafting the affidavit to publishing the advertisement and securing your gazette notification for Aadhar card. Trust Vakil India to make your gazette name change a hassle-free experience.
