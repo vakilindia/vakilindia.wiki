@@ -1,0 +1,1 @@
+For a formal Name Change in Service Record, the official government publication is an essential requirement. Obtaining the [Gazette for Name Change in Service Record](https://vakilindia5.wordpress.com/2025/12/06/name-change-in-service-record/) provides the irrefutable legal proof needed to officially update and authenticate your new name in all employment and pension documents.
