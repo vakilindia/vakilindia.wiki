@@ -1,0 +1,4 @@
+## Gazette Notification for Name Change: Process, Fees & Documents
+
+Obtaining a [**Gazette notification for name change** ](https://sites.google.com/view/vakilindia/name-change/legal-name-change) is the final and most crucial step in making your new identity legally official across all government records. This legal procedure involves submitting a notarized affidavit, publishing an announcement in local newspapers, and filing an application with the Department of Publication. A Gazette notification is mandatory for updating your name on official documents like Passports, PAN cards, and bank accounts. Our comprehensive guide simplifies the complex paperwork, fee structures, and submission process, ensuring your application is accepted without delays. Secure your legal identity today with a seamless Gazette publication.
+
