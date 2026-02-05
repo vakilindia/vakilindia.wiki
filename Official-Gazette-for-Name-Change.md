@@ -1,0 +1,3 @@
+## Gazette Notification for Name Change: Official Gazette Name Change
+
+Secure your legal identity with a [**gazette notification for name change**](https://vakilindia.in/gazette-for-name-change-in-india/). Whether for marriage or personal preference, our guide simplifies the name change gazette process. Learn how to apply for a gazette for name change and ensure your Gazette Name Change is published correctly to update all your official documents.
