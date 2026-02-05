@@ -1,0 +1,3 @@
+## Gazette Notification for Name Change: A Complete Step-by-Step Legal Guide
+
+[**Gazette Notification for Name Change**](https://vakilindia5.wordpress.com/2026/02/02/497/) is the ultimate legal seal of approval for anyone looking to adopt a new identity in India. Whether you are changing your name after marriage, correcting a spelling error in school records, or adopting a new surname for personal reasons, the process can feel like a bureaucratic maze.
