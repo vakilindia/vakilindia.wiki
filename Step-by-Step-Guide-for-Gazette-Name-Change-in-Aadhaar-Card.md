@@ -1,0 +1,3 @@
+## Step by Step Guide for Gazette Name Change in Aadhaar Card
+
+Updating your identity is a major step! A [Gazette Notification for name change in aadhar card](https://advocateadvicestaf.wixsite.com/gazette-name-change/post/step-by-step-guide-for-gazette-name-change-in-aadhaar-card) is the most legally secure way to ensure your documents match. Our guide simplifies the process of filing your application, paying the fees, and getting the official publication you need for UIDAI.
