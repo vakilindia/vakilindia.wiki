@@ -1,0 +1,1 @@
+Wondering how to get a [Gazette notification for name change](https://vakilindia.in/gazette-notification-name-change/)? Follow this complete, hassle-free guide covering document requirements, fees, and the step-by-step application process.
