@@ -1,0 +1,1 @@
+Ensure your name change is legally recognized. Learn how to publish a notification in the Government [Gazette for name change](https://vakilindia5.wordpress.com/2026/05/12/the-ultimate-guide-to-gazette-name-change-process-documents-and-legal-requirements/). Essential for updating PAN card, Aadhar, passport, and other government identity documents.
