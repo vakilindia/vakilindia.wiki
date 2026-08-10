@@ -1,0 +1,2 @@
+Changing your legal name is a significant life milestone, whether it stems from marriage, divorce, spelling corrections, or personal choice. However, navigating legal documentation in India can feel overwhelming without clear guidance. The single most important step to make any name change legally official across all government and private institutions is getting a [**Gazette Name Change**](https://vakilindia5.wordpress.com/2026/08/10/the-ultimate-guide-to-gazette-name-change-in-india-complete-step-by-step-legal-process/) publication.
+
